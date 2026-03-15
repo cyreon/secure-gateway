@@ -3,8 +3,8 @@ add_library(infineon OBJECT)
 target_sources(infineon
         PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Debug/sync_on_halt.c
-        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_Ssw.c
-        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_SswBmhd.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_Ssw.cpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_SswBmhd.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Asc/IfxAsclin_Asc.c
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Lin/IfxAsclin_Lin.c
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Spi/IfxAsclin_Spi.c
@@ -190,8 +190,8 @@ target_sources(infineon
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/Service/CpuGeneric/SysSe/Time/Ifx_DateTime.c
 
         PUBLIC
-        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg.h
-        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_Ssw.h
+        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg.hpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/Configurations/Ifx_Cfg_Ssw.hpp
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Asc/IfxAsclin_Asc.h
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Lin/IfxAsclin_Lin.h
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/Asclin/Spi/IfxAsclin_Spi.h
