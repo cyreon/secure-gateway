@@ -51,9 +51,11 @@ message(STATUS "CMAKE_SIZE:                     ${CMAKE_SIZE}")
 
 #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#
 
+set(CMAKE_C_FLAGS   "-std=c11   -Wall -Wextra -mtc162 -fno-exceptions -fno-unwind-tables -fverbose-asm -fdata-sections -ffunction-sections")
+set(CMAKE_CXX_FLAGS "-std=c++20 -Wall -Wextra -mtc162 -fno-exceptions -fno-unwind-tables -fno-rtti -fno-threadsafe-statics -fverbose-asm -fdata-sections -ffunction-sections")
+
 foreach (language C CXX)
-    set(CMAKE_${language}_FLAGS "-std=c11 -Wall -Wextra -mtc162 -fno-exceptions -fno-unwind-tables -fverbose-asm -fdata-sections -ffunction-sections")
-    set(CMAKE_${language}_FLAGS_DEBUG "-O0 -g3")
+    set(CMAKE_${language}_FLAGS_DEBUG   "-O0 -g3")
     set(CMAKE_${language}_FLAGS_PROFILE "-DNDEBUG -O2 -g -fno-omit-frame-pointer")
     set(CMAKE_${language}_FLAGS_RELEASE "-DNDEBUG -O3")
     message(STATUS "CMAKE_${language}_FLAGS: ${CMAKE_${language}_FLAGS}")

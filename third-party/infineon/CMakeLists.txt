@@ -643,3 +643,5 @@ target_include_directories(infineon
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/_Lib/InternalMux
         ${CMAKE_CURRENT_SOURCE_DIR}/Libraries/iLLD/TC37AED/Tricore/_PinMap
 )
+
+add_subdirectory(cpp20)
